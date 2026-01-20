@@ -123,9 +123,4 @@ npm start
 **Tripti**
 B.Tech Computer Science & Engineering Student
 
----
 
-
-
-Just tell me 😄
-```
